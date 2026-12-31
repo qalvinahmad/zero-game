@@ -73,9 +73,16 @@ share_plus / file_picker · Vercel (web hosting)
 Quality checks in the private repository: static analysis clean, 15 automated tests
 (scoring rules, tournament save/load, insight engine, app launch in three languages).
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source is in a private repository. Access can be shared on request for hiring or
 client review.
 
 [Promo video (MP4)](assets/promo.mp4)
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
